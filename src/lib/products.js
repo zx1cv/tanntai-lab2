@@ -132,3 +132,4 @@ export const products = [
     image: "/images/iced-cocoa.jpg",
   },
 ];
+
