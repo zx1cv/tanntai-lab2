@@ -2,7 +2,7 @@ import Image from "next/image";
 import Button from "@/components/Button";
 import LikeButton from "@/components/LikeButton";
 import QuantityPicker from "@/components/QuantityPicker";
-
+import Link from "next/link";
 
 export default function ProductCard({
   name,
