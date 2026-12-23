@@ -26,7 +26,7 @@ export default async function ProductPage({ params }) {
       </Link>
       <div className="mt-4 overflow-hidden rounded-3xl border border-stone-200/90 bg-white p-6 text-stone-900 shadow-lg shadow-stone-900/5 ring-1 ring-black/[0.02] sm:p-8">
         {product.image && (
-          <div className="mb-6 overflow-hidden rounded-2xl bg-stone-100">
+          <div className="relative mb-6 overflow-hidden rounded-2xl bg-stone-100">
             <Image
               src={product.image}
               alt={product.name}
@@ -36,6 +36,9 @@ export default async function ProductPage({ params }) {
               sizes="(max-width: 768px) 100vw, 704px"
               className="h-64 w-full object-cover sm:h-72"
             />
+            <span className="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/55 px-3.5 py-1 text-xs font-medium text-white shadow-[0_6px_18px_rgba(0,0,0,0.3),inset_0_1px_0_rgba(255,255,255,0.18)] backdrop-blur-md backdrop-saturate-150">
+              {product.category}
+            </span>
           </div>
         )}
         <h1 className="text-3xl font-bold tracking-tight text-stone-900">

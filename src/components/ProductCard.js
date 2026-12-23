@@ -23,7 +23,7 @@ export default function ProductCard({
       }`}
     >
       {image && (
-        <div className="mb-4 overflow-hidden rounded-2xl bg-stone-100">
+        <div className="relative mb-4 overflow-hidden rounded-2xl bg-stone-100">
           <Image
             src={image}
             alt={name}
@@ -34,6 +34,14 @@ export default function ProductCard({
               inStock ? "group-hover:scale-[1.03]" : ""
             }`}
           />
+          <span className="absolute top-3 right-3 rounded-full border border-white/20 bg-black/55 px-3 py-1 text-xs font-medium text-white shadow-[0_4px_14px_rgba(0,0,0,0.28),inset_0_1px_0_rgba(255,255,255,0.18)] backdrop-blur-md backdrop-saturate-150">
+            {category}
+          </span>
+          {!inStock && (
+            <span className="absolute top-3 left-3 rounded-full border border-white/15 bg-neutral-950/70 px-3 py-1 text-xs font-medium text-stone-200 shadow-[0_4px_14px_rgba(0,0,0,0.3)] backdrop-blur-md">
+              หมดชั่วคราว
+            </span>
+          )}
         </div>
       )}
       <div className="flex items-start justify-between gap-2">
@@ -46,9 +54,11 @@ export default function ProductCard({
             {name}
           </Link>
         </h3>
-        <span className="shrink-0 rounded-full border border-brand-100 bg-brand-50 px-3 py-0.5 text-xs font-medium text-brand-700">
-          {category}
-        </span>
+        {!image && (
+          <span className="shrink-0 rounded-full border border-brand-100 bg-brand-50 px-3 py-0.5 text-xs font-medium text-brand-700">
+            {category}
+          </span>
+        )}
       </div>
       <p className="mt-2 flex-1 text-sm leading-relaxed text-stone-600">
         {description}

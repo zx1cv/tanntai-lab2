@@ -4,7 +4,7 @@ export default function Navbar() {
   return (
     <nav
       aria-label="เมนูหลัก"
-      className="sticky top-0 z-20 border-b border-white/10 bg-black/95 shadow-sm backdrop-blur-xl"
+      className="sticky top-0 z-20 border-b border-white/15 bg-neutral-950/78 shadow-[0_8px_30px_rgba(0,0,0,0.18),inset_0_1px_0_rgba(255,255,255,0.08)] backdrop-blur-xl backdrop-saturate-150"
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
         <Link
@@ -16,13 +16,13 @@ export default function Navbar() {
         <div className="flex items-center gap-1.5 text-sm font-medium sm:gap-2">
           <Link
             href="/menu"
-            className="rounded-full px-4 py-1.5 text-stone-200 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400"
+            className="rounded-full border border-transparent px-4 py-1.5 text-stone-200 transition-all duration-150 hover:border-white/15 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400"
           >
             เมนู
           </Link>
           <Link
             href="/about"
-            className="rounded-full px-4 py-1.5 text-stone-200 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400"
+            className="rounded-full border border-transparent px-4 py-1.5 text-stone-200 transition-all duration-150 hover:border-white/15 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400"
           >
             เกี่ยวกับร้าน
           </Link>

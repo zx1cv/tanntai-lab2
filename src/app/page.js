@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-center px-4 py-8 text-center sm:px-6 sm:py-10">
-      <div className="w-full overflow-hidden rounded-3xl border border-stone-900/10 bg-neutral-950 shadow-[0_20px_50px_-18px_rgba(24,24,27,0.38)] ring-1 ring-black/5">
+      <div className="relative w-full overflow-hidden rounded-3xl border border-stone-900/15 bg-neutral-950 shadow-[0_22px_54px_-18px_rgba(24,24,27,0.42)] ring-1 ring-white/10">
         <Image
           src="/images/banner.jpg"
           alt="ozymandias coffee banner"
@@ -14,6 +14,13 @@ export default function Home() {
           sizes="(max-width: 1280px) 100vw, 1152px"
           className="h-auto w-full object-cover"
         />
+        <div className="pointer-events-none absolute right-4 bottom-4 hidden items-center gap-2 rounded-full border border-white/20 bg-black/50 px-4 py-1.5 text-xs font-medium text-stone-100 shadow-[0_8px_24px_rgba(0,0,0,0.35),inset_0_1px_0_rgba(255,255,255,0.18)] backdrop-blur-md backdrop-saturate-150 sm:inline-flex">
+          <span
+            className="h-1.5 w-1.5 rounded-full bg-brand-400"
+            aria-hidden="true"
+          />
+          <span className="tabular-nums">Daily 08:00 – 20:00</span>
+        </div>
       </div>
 
       <section className="mt-8 flex flex-col items-center sm:mt-10">
