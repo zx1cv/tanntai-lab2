@@ -1,8 +1,12 @@
+<<<<<<< HEAD
 import Image from "next/image";
+=======
+>>>>>>> 7ba05bc524f9558a34730f4a0e51b0adf8356c39
 import Link from "next/link";
 
 export default function Home() {
   return (
+<<<<<<< HEAD
     <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-center px-4 py-8 text-center sm:px-6 sm:py-10">
       <div className="w-full overflow-hidden rounded-3xl border border-stone-900/10 bg-neutral-950 shadow-[0_20px_50px_-18px_rgba(24,24,27,0.38)] ring-1 ring-black/5">
         <Image
@@ -30,6 +34,21 @@ export default function Home() {
           ดูเมนูทั้งหมด
         </Link>
       </section>
+=======
+    <main className="mx-auto max-w-5xl px-4 py-16 text-center sm:py-24">
+      <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
+        กาแฟหอมๆ เริ่มต้นวันดีๆ
+      </h1>
+      <p className="mx-auto mt-4 max-w-xl text-lg text-stone-300">
+        ozymandias coffee ร้านกาแฟสมมติสำหรับฝึกทำเว็บ
+      </p>
+      <Link
+        href="/menu"
+        className="mt-8 inline-block rounded-xl bg-sky-600 px-6 py-3 font-medium text-white transition-colors hover:bg-sky-950"
+      >
+        ดูเมนูทั้งหมด
+      </Link>
+>>>>>>> 7ba05bc524f9558a34730f4a0e51b0adf8356c39
     </main>
   );
 }

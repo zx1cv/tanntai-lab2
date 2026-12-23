@@ -1,12 +1,17 @@
 @import "tailwindcss";
 
 @theme inline {
+<<<<<<< HEAD
   --font-sans: "SF Pro TH", "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, var(--font-thai-fallback), sans-serif;
+=======
+  --font-sans: var(--font-geist-sans);
+>>>>>>> 7ba05bc524f9558a34730f4a0e51b0adf8356c39
   --font-mono: var(--font-geist-mono);
 }
 
 @layer base {
   body {
+<<<<<<< HEAD
     font-family: var(--font-sans);
   }
 
@@ -26,11 +31,21 @@
   }
 }
 
+=======
+    font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  }
+}
+
+>>>>>>> 7ba05bc524f9558a34730f4a0e51b0adf8356c39
 @theme {
   --color-brand-50: #faf6f1;
   --color-brand-100: #f1e6d8;
   --color-brand-400: #d6b384;
   --color-brand-600: #8c5a34;
   --color-brand-700: #6f4222;
+<<<<<<< HEAD
   --color-brand-900: #2a180d;
+=======
+  --color-brand-900: #3b2414;
+>>>>>>> 7ba05bc524f9558a34730f4a0e51b0adf8356c39
 }
