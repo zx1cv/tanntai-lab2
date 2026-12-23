@@ -3,10 +3,6 @@ import Image from "next/image";
 import Button from "@/components/Button";
 import LikeButton from "@/components/LikeButton";
 import QuantityPicker from "@/components/QuantityPicker";
-<<<<<<< HEAD
-=======
-import Link from "next/link";
->>>>>>> 7ba05bc524f9558a34730f4a0e51b0adf8356c39
 
 export default function ProductCard({
   id,

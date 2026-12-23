@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 import Image from "next/image";
-=======
->>>>>>> 7ba05bc524f9558a34730f4a0e51b0adf8356c39
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { products } from "@/lib/products";
@@ -13,7 +10,6 @@ export function generateStaticParams() {
 
 export default async function ProductPage({ params }) {
   const { id } = await params;
-<<<<<<< HEAD
   const product = products.find((item) => item.id === Number(id));
 
   if (!product) {
@@ -76,32 +72,6 @@ export default async function ProductPage({ params }) {
                 {product.inStock ? "พร้อมขาย" : "หมดชั่วคราว"}
               </span>
             </dd>
-=======
-  const product = undefined; // TODO D1-1: ใช้ products.find หาเมนูที่ item.id เท่ากับ Number(id)
-
-  // TODO D1-2: ถ้าไม่พบเมนู (product เป็น undefined) ให้เรียก notFound()
-
-  return (
-    <main className="mx-auto w-full max-w-3xl px-4 py-10">
-      <Link href="/menu" className="text-brand-600 hover:underline">
-        ← กลับไปหน้าเมนู
-      </Link>
-      <div className="mt-6 rounded-2xl border border-brand-100 bg-white p-8 shadow-sm">
-        <h1 className="text-3xl font-bold">{product.name}</h1>
-        <p className="mt-2 text-stone-600">{product.description}</p>
-        <dl className="mt-6 space-y-3">
-          <div className="flex border-b border-brand-100 pb-2">
-            <dt className="w-32 font-semibold">หมวด</dt>
-            <dd>{product.category}</dd>
-          </div>
-          <div className="flex border-b border-brand-100 pb-2">
-            <dt className="w-32 font-semibold">ราคา</dt>
-            <dd className="font-bold text-brand-700">{product.price} บาท</dd>
-          </div>
-          <div className="flex border-b border-brand-100 pb-2">
-            <dt className="w-32 font-semibold">สถานะ</dt>
-            <dd>{product.inStock ? "พร้อมขาย" : "หมดชั่วคราว"}</dd>
->>>>>>> 7ba05bc524f9558a34730f4a0e51b0adf8356c39
           </div>
         </dl>
       </div>
