@@ -7,10 +7,11 @@ export default function LikeButton() {
 
   return (
     <button
+      type="button"
       onClick={() => setLikes(likes + 1)}
-      className="mt-3 text-sm text-brand-600 hover:text-brand-700"
+      className="mt-3 -ml-2 inline-flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1 text-sm font-medium tabular-nums text-red-600 transition-colors hover:bg-red-50 hover:text-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
     >
-      🤍 ถูกใจ {likes}
+      ❤️ ถูกใจ {likes}
     </button>
   );
 }

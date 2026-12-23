@@ -1,6 +1,10 @@
 export default function Button({ children }) {
-  const styles =
-    "rounded-lg bg-brand-600 px-5 py-2 font-medium text-white transition-colors hover:bg-brand-700";
+  const buttonClassName =
+    "cursor-pointer rounded-full bg-stone-900 px-5 py-2 text-sm font-medium text-white transition-all duration-150 hover:bg-brand-700 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900";
 
-  return <button className={styles}>{children}</button>;
+  return (
+    <button type="button" className={buttonClassName}>
+      {children}
+    </button>
+  );
 }

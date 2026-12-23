@@ -1,0 +1,19 @@
+export const metadata = { title: "เกี่ยวกับร้าน | Brew Corner" };
+
+export default function AboutPage() {
+  return (
+    <main className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6 sm:py-12">
+      <div className="rounded-3xl border border-stone-200/90 bg-white p-6 inset-shadow-sm ring-1 ring-black/[0.02] sm:p-10">
+        <h1 className="text-3xl font-bold tracking-tight text-stone-900">
+          About Us 
+        </h1>
+        <p className="mt-4 text-base leading-relaxed text-stone-600">
+          Ozymandias Coffee is a fictional coffee shop created as a sample project for the Modern Web Application Development course. All information presented is fictional.
+        </p>
+        <p className="mt-4 rounded-2xl border border-brand-100 bg-brand-50 px-5 py-4 text-sm leading-relaxed inset-shadow-xs text-brand-900">
+          &quot;The shop is open daily from 8:00 AM to 8:00 PM. For further information or inquiries, please contact us on Instagram at @ozymandiascoffee.&quot;
+        </p>
+      </div>
+    </main>
+  );
+}

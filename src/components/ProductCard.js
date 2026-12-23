@@ -1,10 +1,11 @@
+import Link from "next/link";
 import Image from "next/image";
 import Button from "@/components/Button";
 import LikeButton from "@/components/LikeButton";
 import QuantityPicker from "@/components/QuantityPicker";
 
-
 export default function ProductCard({
+  id,
   name,
   description,
   price,
@@ -15,38 +16,59 @@ export default function ProductCard({
 }) {
   return (
     <div
-      className={`rounded-2xl border-2 border-brand-600/20 bg-brand-50 p-6 shadow-md transition-shadow ${
-        inStock ? "hover:shadow-lg" : "opacity-60"
+      className={`group flex flex-col rounded-3xl border border-stone-200/90 bg-white p-5 text-stone-900  ring-1 ring-black/[0.02] transition-all duration-200 sm:p-6 ${
+        inStock
+          ? "hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-xl hover:shadow-stone-900/8 "
+          : "opacity-65"
       }`}
     >
       {image && (
-        <Image
-          src={image}
-          alt={name}
-          width={400}
-          height={300}
-          className="mb-4 h-44 w-full rounded-xl object-cover"
-        />
+        <div className="mb-4 overflow-hidden rounded-2xl bg-stone-100">
+          <Image
+            src={image}
+            alt={name}
+            width={400}
+            height={300}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className={`h-48 w-full object-cover transition-transform duration-300 ${
+              inStock ? "group-hover:scale-[1.03]" : ""
+            }`}
+          />
+        </div>
       )}
-      <div className="flex items-center justify-between gap-2">
-        <h3 className="text-lg font-semibold">
-          {emoji} {name}
+      <div className="flex items-start justify-between gap-2">
+        <h3 className="text-lg font-semibold tracking-tight text-stone-900">
+          <Link
+            href={`/menu/${id}`}
+            className="transition-colors hover:text-brand-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
+          >
+            {emoji ? `${emoji} ` : ""}
+            {name}
+          </Link>
         </h3>
-        <span className="rounded-full bg-brand-100 px-2.5 py-0.5 text-xs font-medium text-brand-700">
+        <span className="shrink-0 rounded-full border border-brand-100 bg-brand-50 px-3 py-0.5 text-xs font-medium text-brand-700">
           {category}
         </span>
       </div>
-      <p className="mt-1 text-sm text-stone-600">{description}</p>
-      <div className="mt-4 flex items-center justify-between">
-        <span className="font-bold text-brand-900">{price} บาท</span>
+      <p className="mt-2 flex-1 text-sm leading-relaxed text-stone-600">
+        {description}
+      </p>
+      <div className="mt-5 flex items-center justify-between border-t border-stone-100 pt-4">
+        <span className="text-lg font-bold tabular-nums text-stone-900">
+          {price} บาท
+        </span>
         {inStock ? (
           <Button>สั่งเลย</Button>
         ) : (
-          <span className="text-sm text-stone-500">หมดชั่วคราว</span>
+          <span className="rounded-full bg-stone-100 px-3 py-1 text-xs font-medium text-stone-500">
+            หมดชั่วคราว
+          </span>
         )}
       </div>
-      <LikeButton />
-      <QuantityPicker />
+      <div className="mt-1">
+        <LikeButton />
+        <QuantityPicker />
+      </div>
     </div>
   );
 }
